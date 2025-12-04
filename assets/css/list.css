@@ -1,0 +1,53 @@
+/* assets/css/styles.css */
+
+/* General body */
+body {
+    background-color: #f0f2f5;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Table container shadow */
+.table-responsive.shadow {
+    border-radius: 1rem;
+    box-shadow: 0 1rem 3rem rgba(0,0,0,0.15);
+}
+
+/* Table hover effect */
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Table header links */
+.table-dark a {
+    text-decoration: none;
+    color: white;
+}
+
+.table-dark a:hover {
+    color: #ffc107;
+}
+
+/* Action buttons */
+.btn-sm {
+    border-radius: 0.5rem;
+}
+
+/* Pagination */
+.pagination .page-item.active .page-link {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: white;
+}
+
+.pagination .page-link {
+    color: #0d6efd;
+}
+
+/* Search form */
+.form-control {
+    border-radius: 0.5rem;
+}
+
+.btn-primary, .btn-secondary {
+    border-radius: 0.5rem;
+}
